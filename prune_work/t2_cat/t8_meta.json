@@ -1,0 +1,48 @@
+{
+ "pair_feature_mean": [
+  0.20601777732372284,
+  0.028785940259695053,
+  0.00380385247990489,
+  0.46562859416007996,
+  0.23822224140167236,
+  0.09813272207975388,
+  0.19685682654380798,
+  82.50189971923828
+ ],
+ "pair_feature_std": [
+  0.4044433832168579,
+  0.0848822146654129,
+  0.2759692966938019,
+  0.23464854061603546,
+  0.2276419997215271,
+  0.09301687777042389,
+  0.1104891374707222,
+  71.82197570800781
+ ],
+ "elem_feature_mean": 5.388439178466797,
+ "elem_feature_std": 4.590236663818359,
+ "element_types": [
+  0,
+  1,
+  2
+ ],
+ "loop_axis": "zero",
+ "min_len": 1,
+ "dssp_def": "native + templates: pydssp with donor_mask = (aatype != PRO); native validity = N/CA/C/O coord_mask > 0.5",
+ "contact_def": "ConFind via Frame2ConFind, prob >= 0.01 (native: stored contact_map_confind)",
+ "pair_feature_names": [
+  "contact_max",
+  "contact_frac",
+  "orientation_cos",
+  "circuit_series",
+  "circuit_parallel_contains",
+  "circuit_parallel_inside",
+  "circuit_cross",
+  "seq_gap"
+ ],
+ "structural_feature_names": [
+  "contact_frac",
+  "orientation_cos"
+ ],
+ "n_rows": 3012589
+}
